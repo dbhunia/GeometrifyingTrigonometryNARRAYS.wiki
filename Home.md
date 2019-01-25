@@ -7,4 +7,9 @@ As on 21-01-2019 the latest generated “**GTNs**” (Geometrifying Trigonometry
 
 Since the **GTNs** have been developed from program, hence it is possible (The Program is capable) to generate any types of GTNs for all kind of LOCKED SET (i.e. for all value of (Θ), sides and also for all rotation angle of LOCKED SET).  
 
-![](https://forums.autodesk.com/t5/image/serverpage/image-id/593817i7A32D0AC4A049151/image-size/large?v=1.0&px=999)
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Geometrifying%20Trigonometry%20NARRAYS%20Debashis%20Bhunia(C).PNG?raw=true)
+
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Geometrifying%20Trigonometry%20NARRAYS%20Outline%20Debashis%20Bhunia(C).PNG?raw=true)
+
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Geometrifying%20Trigonometry%20NARRAYS%20Sympoly%20Debashis%20Bhunia(C).PNG?raw=true)
+
