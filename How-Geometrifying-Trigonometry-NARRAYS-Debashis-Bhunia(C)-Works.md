@@ -1,13 +1,14 @@
-Using my Lisp programing in AutoCAD, we can generate GTNs Debashis Bhunia(C) of sin(Θ)^n, cos(Θ)^n, tan(Θ)^n, sec(Θ)^n, cosec(Θ)^n & cot(Θ)^n.
+Using my Lisp programing in AutoCAD, we can generate GTNs Debashis Bhunia(C) "**Geometrifying Trigonometry NARRAYS Debashis Bhunia(C)**" of sin(Θ)^n, cos(Θ)^n, tan(Θ)^n, sec(Θ)^n, cosec(Θ)^n & cot(Θ)^n.
 
 From there we can find many values, like for sin(Θ)^n and cos(Θ)^n.......
 
-https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/How%20Geometrifying%20Trigonometry%20NARRAYS%20Debashis%20Bhunia(C)%20Works.PNG
+[Geometrifying Trigonometry NARRAYS Debashis Bhunia(C)](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/How%20Geometrifying%20Trigonometry%20NARRAYS%20Debashis%20Bhunia(C)%20Works.PNG)
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/How%20Geometrifying%20Trigonometry%20NARRAYS%20Debashis%20Bhunia(C)%20Works.PNG)
 
 ### Let,
      H1 = HYPOTENUSE of Tringle T1
      P1, P2, P3 = PERPENDICULAR of Tringle T1, T2, T3
-     B1, B2, B3, B4 = PERPENDICULAR of Tringle T1, T2, T3, T4
+     B1, B2, B3, B4 = BASE of Tringle T1, T2, T3, T4
 
 ### From Triangle T1 we get,
      sin(Θ)^2 = (P1/H1)^2 = (7975.641/16988.551)^2 = 0.220
