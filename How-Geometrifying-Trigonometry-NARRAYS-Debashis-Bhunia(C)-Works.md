@@ -2,7 +2,7 @@ Using my Lisp programing in AutoCAD, we can generate GTNs Debashis Bhunia(C) of 
 
 From there we can find many values, like for sin(Θ)^n and cos(Θ)^n.......
 
-
+https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/How%20Geometrifying%20Trigonometry%20NARRAYS%20Debashis%20Bhunia(C)%20Works.PNG
 
 ### Let,
      H1 = HYPOTENUSE of Tringle T1
