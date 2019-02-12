@@ -32,3 +32,8 @@ From there we can find many values, like for sin(Θ)^n and cos(Θ)^n.......
      cos(Θ)^3 = (B3/H1)= (11693.947/16988.551) = 0.688
      cos(Θ)^4 = (B4/H1) = (10325.142/16988.551) = 0.608
      ........ 
+
+
+[https://www.quora.com/profile/DEBASHIS-BHUNIA-2/GeometrifyingTrigonometryNARRAYS](https://www.quora.com/profile/DEBASHIS-BHUNIA-2/GeometrifyingTrigonometryNARRAYS)
+
+[https://forums.autodesk.com/t5/autocad-forum/thanks-to-autocad-for-geometrifying-trigonometry-narrays-c/m-p/8542285#M965019](https://forums.autodesk.com/t5/autocad-forum/thanks-to-autocad-for-geometrifying-trigonometry-narrays-c/m-p/8542285#M965019)
