@@ -1,0 +1,5 @@
+Using my programming in AutoCAD we can generate any combination of "**Geometrifying Trigonometry NARRAYS Debashis Bhunia(C)**".
+
+Here are two sample of them. Geometrifying Trigonometry NARRAYS for One of the NARRAYS for **Sin(Θ))^5 (HPóHPòHPöHPôHP)** and for **Sin(Θ))^4 (HPòHPöHPôHP)**
+
+# **Sin(Θ))^5 (HPóHPòHPöHPôHP)**
