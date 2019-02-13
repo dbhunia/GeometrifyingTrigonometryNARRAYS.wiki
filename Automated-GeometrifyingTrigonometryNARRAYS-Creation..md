@@ -3,4 +3,6 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 Here are two sample of them. Geometrifying Trigonometry NARRAYS for One of the NARRAYS for **Sin(Θ))^5 (HPóHPòHPöHPôHP)** and for **Sin(Θ))^4 (HPòHPöHPôHP)**
 
 # **Sin(Θ))^5 (HPóHPòHPöHPôHP)**
-![aaaaa](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/One%20of%20the%20NARRAYS%20of%20Sin(%CE%98))%5E4.PNG)
+![**Sin(Θ))^5 (HPóHPòHPöHPôHP)**](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/One%20of%20the%20NARRAYS%20of%20Sin(%CE%98))%5E5.PNG)
+
+# **Sin(Θ))^4 (HPòHPöHPôHP)**
