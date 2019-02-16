@@ -20,15 +20,13 @@ Here are two sample of them. Geometrifying Trigonometry NARRAYS for One of the N
 
 ***
 
-### Cos(Θ))^100 with Multiplication form ó , Θ = 30°
-
-![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2030%C2%B0.PNG)
 
 
 ### Cos(Θ))^100 with Multiplication form ó , Θ = 30°
 ![Cos(Θ))^100 with Multiplication form ó , Θ = 30°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2030%C2%B0.PNG)
 
-### Creation video of **Cos(Θ))^100 with Multiplication form ó , Θ = 30°** [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2030%C2%B0.avi)
+### Creation video of **Cos(Θ))^100 with Multiplication form ó , Θ = 30°**
+[Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2030%C2%B0.avi)
 
 
 ***
@@ -36,7 +34,8 @@ Here are two sample of them. Geometrifying Trigonometry NARRAYS for One of the N
 ### Sin(Θ))^100 with Multiplication form ó , Θ = 60°
 ![Sin(Θ))^100 with Multiplication form ó , Θ = 60°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2060%C2%B0.PNG)
 
-### Creation video of **Sin(Θ))^100 with Multiplication form ó , Θ = 60°** [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2060%C2%B0.avi)
+### Creation video of **Sin(Θ))^100 with Multiplication form ó , Θ = 60°**
+[Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2060%C2%B0.avi)
 ***
 
 ### Cos(Θ))^150 with Multiplication form ö , Θ = 15°
@@ -44,7 +43,8 @@ Here are two sample of them. Geometrifying Trigonometry NARRAYS for One of the N
 
 ![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Cos(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2015%C2%B0.PNG)
 
-### Creation video of **Cos(Θ))^150 with Multiplication form ö , Θ = 15°** [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E150%20with%20Multiplication%20form%20%C3%B6%20%2C%20%CE%98%20%3D%2015%C2%B0.avi)
+### Creation video of **Cos(Θ))^150 with Multiplication form ö , Θ = 15°**
+[Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E150%20with%20Multiplication%20form%20%C3%B6%20%2C%20%CE%98%20%3D%2015%C2%B0.avi)
 
 And [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Cos(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2015%C2%B0.mp4)
 ***
@@ -54,6 +54,7 @@ And [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/mast
 
 ![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Sin(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2075%C2%B0.PNG)
 
-### Creation video of **Sin(Θ))^150 with Multiplication form ö , Θ = 75°** [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98))%5E150%20with%20Multiplication%20form%20%C3%B6%20%2C%20%CE%98%20%3D%2075%C2%B0.avi)
+### Creation video of **Sin(Θ))^150 with Multiplication form ö , Θ = 75°**
+[Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98))%5E150%20with%20Multiplication%20form%20%C3%B6%20%2C%20%CE%98%20%3D%2075%C2%B0.avi)
 
 And [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Sin(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2075%C2%B0.mp4)
