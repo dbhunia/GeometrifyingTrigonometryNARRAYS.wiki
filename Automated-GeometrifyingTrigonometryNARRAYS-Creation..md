@@ -20,7 +20,7 @@ Here are two sample of them. Geometrifying Trigonometry NARRAYS for One of the N
 
 
 ### Cos(Θ))^100 with Multiplication form ó , Θ = 30°
-![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2030%C2%B0.PNG)
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20,%20%CE%98%20=%2030%C2%B0.PNG?raw=true)
 
 ### Sin(Θ))^100 with Multiplication form ó , Θ = 60°
 ![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98))%5E100%20with%20Multiplication%20form%20%C3%B3%20%2C%20%CE%98%20%3D%2060%C2%B0.PNG)
