@@ -51,3 +51,4 @@ And [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/mast
 
 ### Creation video of **Sin(Θ))^150 with Multiplication form ö , Θ = 75°** [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98))%5E150%20with%20Multiplication%20form%20%C3%B6%20%2C%20%CE%98%20%3D%2075%C2%B0.avi)
 
+And [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Sin(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2075%C2%B0.mp4)
