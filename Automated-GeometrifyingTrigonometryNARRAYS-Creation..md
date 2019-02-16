@@ -37,6 +37,8 @@ Here are two sample of them. Geometrifying Trigonometry NARRAYS for One of the N
 ### Cos(Θ))^150 with Multiplication form ö , Θ = 15°
 ![Cos(Θ))^150 with Multiplication form ö , Θ = 15°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E150%20with%20Multiplication%20form%20%C3%B6%20%2C%20%CE%98%20%3D%2015%C2%B0.PNG)
 
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Cos(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2015%C2%B0.PNG)
+
 ### Creation video of **Cos(Θ))^150 with Multiplication form ö , Θ = 15°** [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98))%5E150%20with%20Multiplication%20form%20%C3%B6%20%2C%20%CE%98%20%3D%2015%C2%B0.avi)
 ***
 
