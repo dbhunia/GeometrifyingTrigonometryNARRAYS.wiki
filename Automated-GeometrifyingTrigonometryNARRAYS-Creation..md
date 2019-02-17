@@ -58,3 +58,6 @@ And [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/mast
 [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98))%5E150%20with%20Multiplication%20form%20%C3%B6%20%2C%20%CE%98%20%3D%2075%C2%B0.avi)
 
 And [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Sin(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2075%C2%B0.mp4)
+
+
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98)%5E100%20with%20Multip%20Form%20%C3%B3%2C%20%CE%98%20%3D%2030%C2%B0.PNG)
