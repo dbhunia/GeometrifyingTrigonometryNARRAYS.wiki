@@ -28,6 +28,11 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 ![Cos(Θ)^150 with Multiplication form ö , Θ = 15°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Cos(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2015%C2%B0.PNG)
 
 ### Creation video of **Cos(Θ)^150 with Multiplication form ö , Θ = 15°** is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Cos(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2015%C2%B0.mp4)
+
+### Cos(Θ)^200 with Multiplication form ô , Θ = 15°
+![Cos(Θ)^200 with Multiplication form ô , Θ = 15°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98)%5E200%20with%20Multip%20Form%20%C3%B4%2C%20%CE%98%20%3D%2015%C2%B0.PNG)
+
+
 ***
 
 ### Sin(Θ)^150 with Multiplication form ö , Θ = 75°
