@@ -36,12 +36,11 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 ***
 
 ### Sin(Θ)^150 with Multiplication form ö , Θ = 75°
-
 ![Sin(Θ)^150 with Multiplication form ö , Θ = 75°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Sin(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2075%C2%B0.PNG)
 
 ### Creation video of **Sin(Θ)^150 with Multiplication form ö , Θ = 75°** is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Sin(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2075%C2%B0.mp4)
 
-
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98)%5E200%20with%20Multip%20Form%20%C3%B4%2C%20%CE%98%20%3D%2075%C2%B0.PNG)
 ***
 ### Cos(Θ)^100 with Multiplication form ó , Θ = 30°
 
