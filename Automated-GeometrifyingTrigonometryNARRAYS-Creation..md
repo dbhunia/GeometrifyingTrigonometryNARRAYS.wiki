@@ -60,14 +60,16 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 ### Creation video of Sin(Θ)^100 with Multiplication form ó , Θ = 60° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98)%5E100%20with%20Multip%20Form%20%C3%B3%2C%20%CE%98%20%3D%2060%C2%B0.mp4)
 
 ***
+### Tan(Θ)^150 with Multiplication form ö , Θ = 44°  
+![Tan(Θ)^150 with Multiplication form ö , Θ = 44°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Tan(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2044%C2%B0.PNG)
 
-![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Tan(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2044%C2%B0.PNG)
+### Creation video of Tan(Θ)^150 with Multiplication form ö , Θ = 44° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Tan(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2044%C2%B0.mp4)
 
-### Creation video of 
+### Cot(Θ)^150 with Multiplication form ö , Θ = 46°
 
-![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cot(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2046%C2%B0.PNG)
+![Cot(Θ)^150 with Multiplication form ö , Θ = 46°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cot(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2046%C2%B0.PNG)
 
-### Creation video of 
+### Creation video of Cot(Θ)^150 with Multiplication form ö , Θ = 46° is
 
 ***
 
