@@ -49,7 +49,7 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 
 ![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98)%5E100%20with%20Multip%20Form%20%C3%B3%2C%20%CE%98%20%3D%2030%C2%B0.PNG)
 
-### Creation video of **Cos(Θ)^100 with Multiplication form ó , Θ = 30°** is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98)%5E100%20with%20Multip%20Form%20%C3%B3%2C%20%CE%98%20%3D%2030%C2%B0.mp4)
+### Creation video of Cos(Θ)^100 with Multiplication form ó , Θ = 30° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98)%5E100%20with%20Multip%20Form%20%C3%B3%2C%20%CE%98%20%3D%2030%C2%B0.mp4)
 
 ***
 
@@ -57,15 +57,24 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 
 ![Sin(Θ)^100 with Multiplication form ó , Θ = 60°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98)%5E100%20with%20Multip%20Form%20%C3%B3%2C%20%CE%98%20%3D%2060%C2%B0.PNG)
 
-### Creation video of **Sin(Θ)^100 with Multiplication form ó , Θ = 60°** is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98)%5E100%20with%20Multip%20Form%20%C3%B3%2C%20%CE%98%20%3D%2060%C2%B0.mp4)
+### Creation video of Sin(Θ)^100 with Multiplication form ó , Θ = 60° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98)%5E100%20with%20Multip%20Form%20%C3%B3%2C%20%CE%98%20%3D%2060%C2%B0.mp4)
 
 ***
 
 ![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Tan(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2044%C2%B0.PNG)
 
+### Creation video of 
 
 ![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cot(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2046%C2%B0.PNG)
 
+### Creation video of 
+
 ***
 
+![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Tan(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2046%C2%B0.PNG)
+
+### Creation video of 
+
 ![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cot(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2044%C2%B0.PNG)
+
+### Creation video of 
