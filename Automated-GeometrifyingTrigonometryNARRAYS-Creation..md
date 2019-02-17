@@ -69,7 +69,7 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 
 ![Cot(Θ)^150 with Multiplication form ö , Θ = 46°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cot(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2046%C2%B0.PNG)
 
-### Creation video of Cot(Θ)^150 with Multiplication form ö , Θ = 46° is
+### Creation video of Cot(Θ)^150 with Multiplication form ö , Θ = 46° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cot(%CE%98)%5E150%20with%20Multip%20Form%20%C3%B6%2C%20%CE%98%20%3D%2046%C2%B0.mp4)
 
 ***
 
