@@ -43,8 +43,7 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 ### Sin(Θ)^200 with Multiplication form ô , Θ = 75°
 ![Sin(Θ)^200 with Multiplication form ô , Θ = 75°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98)%5E200%20with%20Multip%20Form%20%C3%B4%2C%20%CE%98%20%3D%2075%C2%B0.PNG)
 
-### Creation video of Sin(Θ)^200 with Multiplication form ô , Θ = 75° is
-
+### Creation video of Sin(Θ)^200 with Multiplication form ô , Θ = 75° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98)%5E200%20with%20Multip%20Form%20%C3%B4%2C%20%CE%98%20%3D%2075%C2%B0.mp4)
 ***
 ### Cos(Θ)^100 with Multiplication form ó , Θ = 30°
 
