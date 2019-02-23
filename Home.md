@@ -14,6 +14,9 @@ Since the **GTNs Debashis Bhunia(C)** have been developed from program, hence it
 ![](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Geometrifying%20Trigonometry%20NARRAYS%20Sympoly%20Debashis%20Bhunia(C).PNG?raw=true)
 
 
+**Nath-Bhunia-Bhattacharjee Theory of non-Imaginary & Calculus free Geometry©**
+
+![Nath-Bhunia-Bhattacharjee Theory of non-Imaginary & Calculus free Geometry©](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/(1%20%2B%20Tan(%CE%98))%5E180.PNG)
 Must check ....
 
 [Geometrifying Trigonometry](https://github.com/SanjoyNath/GeometrifyingTrigonometry/wiki)
