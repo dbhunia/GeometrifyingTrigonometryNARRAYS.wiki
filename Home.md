@@ -18,11 +18,12 @@ Since the **GTNs Debashis Bhunia(C)** have been developed from program, hence it
 
 ![Nath-Bhunia-Bhattacharjee Theory of non-Imaginary & Calculus free Geometry©](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/(1%20%2B%20Tan(%CE%98))%5E180.PNG)
 
-**Creation video is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/(1%20%2B%20Tan(%CE%98))%5E180.mp4)**
+**Creation video of (1 + Tan(Θ)   )^180 with Θ=1 is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/(1%20%2B%20Tan(%CE%98))%5E180.mp4)**
 
 Must check ....
 
 https://forums.autodesk.com/t5/autocad-forum/achieved-non-calculus-non-imaginary-number-spline-grids-with/td-p/8616387
 
 [Geometrifying Trigonometry](https://github.com/SanjoyNath/GeometrifyingTrigonometry/wiki)
+
 [Geometrifying Trigonometry NARRAYS(C) ](https://forums.autodesk.com/t5/autocad-forum/thanks-to-autocad-for-geometrifying-trigonometry-narrays-c/m-p/8542285#M965019)
