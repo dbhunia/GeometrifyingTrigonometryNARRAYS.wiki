@@ -19,7 +19,7 @@ Since the **GTNs Debashis Bhunia©** have been developed from program, hence it 
 
 ![Nath-Bhunia-Bhattacharjee Theory of non-Imaginary & Calculus free Geometry©](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/(1%20%2B%20Tan(%CE%98))%5E180.PNG)
 
-**Creation video of (1 + Tan(Θ)   )^180 with Θ=1° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/(1%20%2B%20Tan(%CE%98))%5E180.mp4)**
+**Creation of "GTNs Debashis Bhunia©"  of (1 + Tan(Θ)   )^180 with Θ=1° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/(1%20%2B%20Tan(%CE%98))%5E180.mp4)**
 
 Must check ....
 
