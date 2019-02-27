@@ -21,6 +21,8 @@ Since the **GTNs Debashis Bhunia©** have been developed from program, hence it 
 
 **Creation of "GTNs Debashis Bhunia©"  of (1 + Tan(Θ)   )^180 with Θ=1° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/(1%20%2B%20Tan(%CE%98))%5E180.mp4)**
 
+![https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Sin%20Power%20Spiral(C)%20with%20Multi.%20Form%20%C3%B4.PNG](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Sin%20Power%20Spiral(C)%20with%20Multi.%20Form%20%C3%B4.PNG)
+
 
 ![https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Cos%20Power%20Twin%20Spiral(C)%20with%20Multi.%20Form%20%C3%B6.PNG](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Cos%20Power%20Twin%20Spiral(C)%20with%20Multi.%20Form%20%C3%B6.PNG)
 
