@@ -21,7 +21,7 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 ***
 
 
-
+![https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Cos%20Power%20Twin%20Spiral(C)%20with%20Multi.%20Form%20%C3%B6.PNG](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Cos%20Power%20Twin%20Spiral(C)%20with%20Multi.%20Form%20%C3%B6.PNG)
 
 
 ### Cos(Θ)^150 with Multiplication form ö , Θ = 15°
@@ -35,10 +35,17 @@ Using my programming in AutoCAD we can generate any combination of "**Geometrify
 ### Creation video of Cos(Θ)^200 with Multiplication form ô , Θ = 15° is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Cos(%CE%98)%5E200%20with%20Multip%20Form%20%C3%B4%2C%20%CE%98%20%3D%2015%C2%B0.mp4)
 ***
 
+
+![https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Sin%20Power%20Twin%20Spiral(C)%20with%20Multi.%20Form%20%C3%B6.PNG](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Sin%20Power%20Twin%20Spiral(C)%20with%20Multi.%20Form%20%C3%B6.PNG)
+
 ### Sin(Θ)^150 with Multiplication form ö , Θ = 75°
 ![Sin(Θ)^150 with Multiplication form ö , Θ = 75°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Sin(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2075%C2%B0.PNG)
 
 ### Creation video of **Sin(Θ)^150 with Multiplication form ö , Θ = 75°** is [Here](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/2-%20%20Sin(%CE%98)%5E150%20with%20Multiplication%20form%20%C3%B6%2C%20%CE%98%20%3D%2075%C2%B0.mp4)
+
+
+![https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Sin%20Power%20Spiral(C)%20with%20Multi.%20Form%20%C3%B4.PNG](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Debashis%20Bhunia's%20Sin%20Power%20Spiral(C)%20with%20Multi.%20Form%20%C3%B4.PNG)
+
 
 ### Sin(Θ)^200 with Multiplication form ô , Θ = 75°
 ![Sin(Θ)^200 with Multiplication form ô , Θ = 75°](https://github.com/dbhunia/GeometrifyingTrigonometryNARRAYS/blob/master/Sin(%CE%98)%5E200%20with%20Multip%20Form%20%C3%B4%2C%20%CE%98%20%3D%2075%C2%B0.PNG)
